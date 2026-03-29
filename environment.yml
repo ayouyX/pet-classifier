@@ -1,0 +1,17 @@
+name: pet-classifier
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - tensorflow==2.15.0
+    - tensorflow-datasets==4.9.4
+    - numpy==1.26.0
+    - matplotlib==3.8.0
+    - scikit-learn==1.3.0
+    - fastapi==0.110.0
+    - uvicorn==0.27.0
+    - python-multipart==0.0.9
+    - pillow==10.2.0
